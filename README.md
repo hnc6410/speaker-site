@@ -3,7 +3,7 @@
 A simple, accessible website where visitors can request a meeting with a public speaking coach.
 It is plain HTML, CSS and JavaScript, so there is nothing to install or build.
 
-**Live site:** https://YOUR-USERNAME.github.io/speaker-site/ (replace with your link)
+**Live site:** https://hnc6410.github.io/speaker-site/
 
 ## How it works
 
