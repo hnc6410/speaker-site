@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Speaker Name | Public Speaking Coach</title>
+  <meta name="description" content="Book a meeting with Speaker Name, a public speaking coach. Intro calls, coaching sessions, workshops and keynote inquiries.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">Speaker Name</a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a class="nav-cta" href="#book">Book a meeting</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <p class="eyebrow">Public speaking coach</p>
+        <h1 id="hero-title">Speak clearly. Speak with confidence.</h1>
+        <p class="lead">One-on-one coaching, team workshops and keynote talks that help you say what matters and be heard.</p>
+        <a class="button" href="#book">Book a meeting</a>
+      </div>
+    </section>
+
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="container">
+        <h2 id="services-title">Ways to work together</h2>
+        <ul class="card-grid">
+          <li class="card">
+            <h3>Intro call</h3>
+            <p class="meta">20 minutes &middot; Free</p>
+            <p>Tell me about your goals and we will decide together if coaching is a good fit.</p>
+          </li>
+          <li class="card">
+            <h3>Coaching session</h3>
+            <p class="meta">50 minutes &middot; One-on-one</p>
+            <p>Work on a specific talk, interview or presentation. You leave with feedback and a clear next step.</p>
+          </li>
+          <li class="card">
+            <h3>Team workshop</h3>
+            <p class="meta">Half day or full day</p>
+            <p>Practical training for groups, covering structure, delivery and handling nerves and questions.</p>
+          </li>
+          <li class="card">
+            <h3>Keynote inquiry</h3>
+            <p class="meta">30-minute planning call</p>
+            <p>Planning an event? Share the date, audience and theme and we will talk through what is possible.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt" aria-labelledby="about-title">
+      <div class="container narrow">
+        <h2 id="about-title">About Speaker Name</h2>
+        <p>Speaker Name is a placeholder. Replace this paragraph with a short bio of the speaker: their background, their experience, and the kinds of speakers they help.</p>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section" aria-labelledby="how-title">
+      <div class="container narrow">
+        <h2 id="how-title">How booking works</h2>
+        <ol class="steps">
+          <li><strong>Send a request.</strong> Pick a meeting type, a day and a time of day that suits you.</li>
+          <li><strong>Get a reply.</strong> You will hear back within two business days with a confirmed time.</li>
+          <li><strong>Meet.</strong> You will receive a video link or location before we meet.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="book" class="section section-alt" aria-labelledby="book-title">
+      <div class="container narrow">
+        <h2 id="book-title">Book a meeting</h2>
+        <p class="form-intro">Fill in the form and I will confirm a time by email. Fields marked <span aria-hidden="true">*</span><span class="visually-hidden">with an asterisk</span> are required.</p>
+
+        <div id="error-summary" class="error-summary" role="alert" tabindex="-1" hidden>
+          <h3>Please fix the following</h3>
+          <ul id="error-list"></ul>
+        </div>
+
+        <div id="form-status" class="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+
+        <form id="booking-form" novalidate>
+          <div class="field">
+            <label for="name">Full name <span aria-hidden="true">*</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+            <p class="error" id="name-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address <span aria-hidden="true">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+            <p class="error" id="email-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="meeting-type">Meeting type <span aria-hidden="true">*</span></label>
+            <select id="meeting-type" name="meeting_type" required aria-describedby="meeting-type-error">
+              <option value="">Choose one</option>
+              <option>Intro call (20 min, free)</option>
+              <option>Coaching session (50 min)</option>
+              <option>Team workshop inquiry</option>
+              <option>Keynote inquiry (30 min planning call)</option>
+            </select>
+            <p class="error" id="meeting-type-error" hidden></p>
+          </div>
+
+          <div class="field">
+            <label for="date">Preferred date <span aria-hidden="true">*</span></label>
+            <input id="date" name="preferred_date" type="date" required aria-describedby="date-hint date-error">
+            <p class="hint" id="date-hint">Weekdays only, starting tomorrow.</p>
+            <p class="error" id="date-error" hidden></p>
+          </div>
+
+          <fieldset class="field" aria-describedby="time-error">
+            <legend>Preferred time of day <span aria-hidden="true">*</span></legend>
+            <div class="radio-row">
+              <label class="radio"><input type="radio" name="time_of_day" value="Morning (9am to 12pm)"> Morning (9am to 12pm)</label>
+              <label class="radio"><input type="radio" name="time_of_day" value="Afternoon (12pm to 5pm)"> Afternoon (12pm to 5pm)</label>
+              <label class="radio"><input type="radio" name="time_of_day" value="Evening (5pm to 8pm)"> Evening (5pm to 8pm)</label>
+            </div>
+            <p class="hint">Times are in Eastern Time (ET).</p>
+            <p class="error" id="time-error" hidden></p>
+          </fieldset>
+
+          <div class="field">
+            <label for="message">What would you like to work on? <span class="optional">(optional)</span></label>
+            <textarea id="message" name="message" rows="4"></textarea>
+          </div>
+
+          <!-- Spam trap: real people never see or fill this in -->
+          <div class="trap" aria-hidden="true">
+            <label for="website">Leave this field empty</label>
+            <input id="website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <button class="button" type="submit" id="submit-button">Request meeting</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="container narrow">
+        <h2 id="faq-title">Questions</h2>
+        <details>
+          <summary>Do you meet online or in person?</summary>
+          <p>Both. Online sessions use video call. In-person sessions are available by arrangement.</p>
+        </details>
+        <details>
+          <summary>How far ahead should I book?</summary>
+          <p>Two weeks ahead is ideal, but send a request anyway if your date is sooner.</p>
+        </details>
+        <details>
+          <summary>Can I reschedule?</summary>
+          <p>Yes. Reply to your confirmation email at least 24 hours before and we will find a new time.</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Speaker Name</p>
+      <p><a href="mailto:hello@example.com" id="footer-email">hello@example.com</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
