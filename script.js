@@ -4,10 +4,10 @@
 const CONFIG = {
   // Paste your Formspree form address here (see the README, step 5).
   // While it still contains YOUR_FORM_ID, the form opens an email instead.
-  formEndpoint: "https://formspree.io/f/YOUR_FORM_ID",
+  formEndpoint: "https://formspree.io/f/xqpqvwqr",
 
   // The email address that receives booking requests.
-  contactEmail: "hello@example.com"
+  contactEmail: "hnc6410@nyu.edu"
 };
 
 /* ------------------------------------------------------------
